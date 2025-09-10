@@ -1,0 +1,4 @@
+!include configs/theory_camb_tanh.yaml
+!include configs/sampler_zeus.yaml
+
+output: outputs/test_tanh

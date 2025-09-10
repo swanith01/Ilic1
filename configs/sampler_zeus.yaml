@@ -1,0 +1,7 @@
+sampler:
+  zeus:
+    nwalkers: 32
+    tune: 400
+    maxiter: 2000
+    output_every: 200
+    checkpoint_every: 500
